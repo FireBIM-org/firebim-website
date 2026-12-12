@@ -1,0 +1,11 @@
+# Hosting, build and operations files. Changes need review from the operations owner.
+# Content, pages and ontology releases have no required owner.
+
+# Ownership rules
+/.github/CODEOWNERS          @KaareH
+
+# CI and GitHub Pages deployment
+/.github/workflows/          @KaareH
+
+# Static export settings required by GitHub Pages
+/next.config.ts              @KaareH
