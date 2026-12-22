@@ -8,6 +8,10 @@
     "build": "next build",
     "start": "next start",
     "lint": "next lint",
+    "check:boundaries": "depcruise src --config .dependency-cruiser.cjs",
+    "check:design": "eslint -c eslint.design.config.mjs src",
+    "check:types-strict": "tsc -p tsconfig.strict.json --noEmit",
+    "check:dead-code": "knip --no-progress",
     "ontologies:build": "node scripts/ontologies/build-registry.mjs",
     "ontologies:prepare": "node scripts/ontologies/prepare-release.mjs"
   },
@@ -24,10 +28,13 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "dependency-cruiser": "^18.9.1",
     "eslint": "^9",
     "eslint-config-next": "15.1.4",
+    "knip": "^6.57.0",
     "postcss": "^8",
     "tailwindcss": "^3.4.1",
-    "typescript": "^5"
+    "typescript": "^5",
+    "typescript-eslint": "^8.20.0"
   }
 }
